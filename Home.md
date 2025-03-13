@@ -65,7 +65,7 @@ To get started quickly:
 ## Contribution Guidelines
 
 1. **Branching Strategy**  
-   - We use a simplified [Git Flow model](#) with `main`, `develop`, and feature/hotfix branches.
+   - We use a simplified [Git Flow model](./Git-Flow-Branching-Guidelines) with `main`, `develop`, and feature/hotfix branches.
 
 2. **Pull Requests**  
    - Always create a PR from your feature branch into `develop` (or `main` if it’s a hotfix).  
