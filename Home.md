@@ -73,5 +73,6 @@ To get started quickly:
 3. **Code Reviews**  
    - At least one team member must review and approve your PR before merging.
 
-
+4. **Update Card Progress**  
+   - Be sure to update the progress of every task card as you work on the project.
 
