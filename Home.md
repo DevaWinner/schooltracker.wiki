@@ -8,8 +8,7 @@ Welcome to the **Schooltracker** Wiki! This space provides in-depth documentatio
 1. [Project Overview](#project-overview)  
 2. [Getting Started](#getting-started)  
 3. [Key Documentation](#key-documentation)  
-4. [Contribution Guidelines](#contribution-guidelines)  
-5. [Support](#support)
+4. [Contribution Guidelines](#contribution-guidelines)
 
 ---
 
