@@ -136,6 +136,7 @@ Keep names short and descriptive, avoiding spaces or uppercase letters.
    - Summarize what the branch does, e.g., “Add user profile page.”
 2. **Pull Request Description**  
    - Include details about changes, references to issues/tickets, or any relevant screenshots.
+   - Link a pull request to an issue by using a supported keyword in the pull request's description so the issue is tracked as the pull request progresses see [This article](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue)
 3. **Code Review**  
    - Another team member reviews the changes, checks for conflicts, and ensures tests pass.
 4. **Merge Strategy**  
