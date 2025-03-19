@@ -31,7 +31,7 @@ backend/
 │   │   ├── tests.py
 │   │   ├── urls.py
 │   │   └── views.py
-│   └── schools/                   # Manages the international school directory
+│   └── schools/                   # Manages the international schools directory
 │       ├── migrations/
 │       ├── __init__.py
 │       ├── admin.py
