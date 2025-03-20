@@ -1,5 +1,3 @@
-# Backend Wiki for Schooltracker
-
 This document outlines how to structure, set up, and build the Schooltracker backend. Follow these guidelines to ensure consistency across API endpoints, database models, utility functions, and project organization. This wiki also includes instructions for setting up the virtual environment, generating the `.env` file, and integrating Supabase and Cloudinary. Currently, the project includes two apps (`users` and `schools`) which may or may not be sufficient for all the project's logic. Feel free to add new Django applications as needed.
 
 ---
